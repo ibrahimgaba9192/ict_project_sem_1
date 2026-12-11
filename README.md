@@ -1,4 +1,4 @@
-# Noiré Brew Website (v2)
+# Noiré Brew Website 
  
 A multi-page static website for **Noiré Brew**, a fictional coffee shop in Islamabad, built for the Applications of ICT website planning assignment. It uses plain HTML and CSS only, with no frameworks, build tools or JavaScript.
  
